@@ -1,1176 +1,1190 @@
 <!DOCTYPE html>
+<!DOCTYPE html>
+
+<!DOCTYPE html>
+
+<!DOCTYPE html>
+
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="Portfolio of Ibrahim Fathima Risani, Computer Science graduate, software developer, QA tester and AI researcher." name="description"/>
+<title>Ibrahim Fathima Risani | Software Engineer &amp; AI Developer</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=Playfair+Display:wght@700&amp;display=swap" rel="stylesheet"/>
+<style>
+    :root {
+      --primary: #6d5dfc;
+      --primary-dark: #5748e5;
+      --secondary: #9b8cff;
+      --text: #171722;
+      --muted: #676779;
+      --surface: #ffffff;
+      --surface-alt: #f7f7fc;
+      --border: #e6e6ef;
+      --success: #1f9d68;
+      --shadow: 0 20px 60px rgba(30, 28, 65, 0.12);
+      --radius: 24px;
+    }
 
-  <meta
-    name="viewport"
-    content="width=device-width, initial-scale=1.0"
-  >
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
 
-  <meta
-    name="description"
-    content="Fathima Risani - Computer Science undergraduate and full-stack developer portfolio."
-  >
+    html {
+      scroll-behavior: smooth;
+    }
 
-  <title>Fathima Risani | Portfolio</title>
+    body {
+      font-family: "Manrope", sans-serif;
+      background: var(--surface);
+      color: var(--text);
+      line-height: 1.7;
+      overflow-x: hidden;
+    }
 
-  <link
-    rel="preconnect"
-    href="https://fonts.googleapis.com"
-  >
+    body.dark {
+      --text: #f5f5fb;
+      --muted: #b7b6c8;
+      --surface: #12121a;
+      --surface-alt: #1a1a25;
+      --border: #2b2b38;
+      --shadow: 0 20px 60px rgba(0, 0, 0, 0.32);
+    }
 
-  <link
-    rel="preconnect"
-    href="https://fonts.gstatic.com"
-    crossorigin
-  >
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
 
-  <link
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@700&display=swap"
-    rel="stylesheet"
-  >
+    img {
+      display: block;
+      width: 100%;
+    }
 
-  <link
-    rel="stylesheet"
-    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
-  >
+    button,
+    input,
+    textarea {
+      font: inherit;
+    }
 
-  <link rel="stylesheet" href="style.css">
+    .container {
+      width: min(1120px, calc(100% - 40px));
+      margin: 0 auto;
+    }
+
+    .section {
+      padding: 96px 0;
+    }
+
+    .section-alt {
+      background: var(--surface-alt);
+    }
+
+    .section-heading {
+      max-width: 720px;
+      margin-bottom: 48px;
+    }
+
+    .section-heading.center {
+      margin-inline: auto;
+      text-align: center;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--primary);
+      text-transform: uppercase;
+      letter-spacing: 0.18em;
+      font-size: 12px;
+      font-weight: 800;
+      margin-bottom: 14px;
+    }
+
+    .eyebrow::before {
+      content: "";
+      width: 28px;
+      height: 2px;
+      background: var(--primary);
+      border-radius: 50px;
+    }
+
+    .section-heading h2,
+    .about-content h2,
+    .contact-content h2 {
+      font-family: "Playfair Display", serif;
+      font-size: clamp(34px, 5vw, 52px);
+      line-height: 1.12;
+      margin-bottom: 16px;
+    }
+
+    .section-heading p,
+    .about-content p,
+    .contact-content p {
+      color: var(--muted);
+    }
+
+    .site-header {
+      position: fixed;
+      inset: 0 0 auto;
+      z-index: 1000;
+      background: rgba(255, 255, 255, 0.86);
+      border-bottom: 1px solid transparent;
+      backdrop-filter: blur(18px);
+      transition: 0.3s ease;
+    }
+
+    body.dark .site-header {
+      background: rgba(18, 18, 26, 0.86);
+    }
+
+    .site-header.scrolled {
+      border-color: var(--border);
+      box-shadow: 0 10px 30px rgba(30, 28, 65, 0.07);
+    }
+
+    .navbar {
+      min-height: 76px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-weight: 800;
+    }
+
+    .brand-mark {
+      width: 42px;
+      height: 42px;
+      display: grid;
+      place-items: center;
+      border-radius: 14px;
+      color: white;
+      background: linear-gradient(135deg, var(--primary), var(--secondary));
+      box-shadow: 0 12px 25px rgba(109, 93, 252, 0.32);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      color: var(--muted);
+      font-size: 14px;
+      font-weight: 700;
+      transition: 0.2s ease;
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+      color: var(--primary);
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .theme-toggle,
+    .menu-toggle {
+      border: 1px solid var(--border);
+      color: var(--text);
+      background: var(--surface);
+      cursor: pointer;
+    }
+
+    .theme-toggle {
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+    }
+
+    .menu-toggle {
+      display: none;
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      padding: 10px;
+    }
+
+    .menu-toggle span {
+      display: block;
+      height: 2px;
+      margin: 5px 0;
+      border-radius: 50px;
+      background: var(--text);
+    }
+
+    .primary-button,
+    .secondary-button {
+      display: inline-flex;
+      justify-content: center;
+      align-items: center;
+      gap: 10px;
+      min-height: 48px;
+      padding: 0 22px;
+      border-radius: 14px;
+      font-weight: 800;
+      border: 1px solid transparent;
+      transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+      cursor: pointer;
+    }
+
+    .primary-button {
+      color: #fff;
+      background: linear-gradient(135deg, var(--primary), var(--secondary));
+      box-shadow: 0 16px 30px rgba(109, 93, 252, 0.28);
+    }
+
+    .secondary-button {
+      color: var(--text);
+      background: var(--surface);
+      border-color: var(--border);
+    }
+
+    .primary-button:hover,
+    .secondary-button:hover {
+      transform: translateY(-3px);
+    }
+
+    .hero {
+      position: relative;
+      min-height: 100vh;
+      display: grid;
+      align-items: center;
+      padding: 130px 0 80px;
+      overflow: hidden;
+      background:
+        radial-gradient(circle at 10% 20%, rgba(109, 93, 252, 0.16), transparent 34%),
+        radial-gradient(circle at 90% 22%, rgba(155, 140, 255, 0.18), transparent 28%);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.08fr 0.92fr;
+      align-items: center;
+      gap: 64px;
+    }
+
+    .hero-content h1 {
+      max-width: 760px;
+      font-family: "Playfair Display", serif;
+      font-size: clamp(48px, 7vw, 78px);
+      line-height: 1.05;
+      margin-bottom: 24px;
+    }
+
+    .hero-content h1 span {
+      color: var(--primary);
+    }
+
+    .hero-content > p {
+      max-width: 650px;
+      color: var(--muted);
+      font-size: 18px;
+      margin-bottom: 32px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-bottom: 34px;
+    }
+
+    .hero-stats {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 28px;
+    }
+
+    .hero-stat strong {
+      display: block;
+      font-size: 24px;
+      color: var(--text);
+    }
+
+    .hero-stat span {
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .hero-card {
+      position: relative;
+      padding: 28px;
+      border: 1px solid var(--border);
+      border-radius: 32px;
+      background: linear-gradient(155deg, var(--surface), var(--surface-alt));
+      box-shadow: var(--shadow);
+    }
+
+    .hero-photo-wrap {
+      position: relative;
+      border-radius: 24px;
+      overflow: hidden;
+      aspect-ratio: 4 / 5;
+      background: linear-gradient(135deg, #dedafc, #f2f0ff);
+    }
+
+    .hero-photo-wrap img {
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .availability {
+      position: absolute;
+      left: 20px;
+      bottom: 20px;
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      padding: 10px 14px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.9);
+      color: #222;
+      font-size: 12px;
+      font-weight: 800;
+      backdrop-filter: blur(10px);
+    }
+
+    .availability::before {
+      content: "";
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: var(--success);
+      box-shadow: 0 0 0 5px rgba(31, 157, 104, 0.14);
+    }
+
+    .floating-skill {
+      position: absolute;
+      right: -28px;
+      top: 60px;
+      padding: 14px 18px;
+      border-radius: 16px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow);
+      font-weight: 800;
+    }
+
+    .floating-project {
+      position: absolute;
+      left: -35px;
+      bottom: 80px;
+      padding: 16px 18px;
+      border-radius: 16px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow);
+    }
+
+    .floating-project strong {
+      display: block;
+      font-size: 20px;
+      color: var(--primary);
+    }
+
+    .floating-project span {
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+      align-items: center;
+      gap: 72px;
+    }
+
+    .about-image {
+      padding: 20px;
+      border-radius: 30px;
+      background: linear-gradient(135deg, rgba(109, 93, 252, 0.12), rgba(155, 140, 255, 0.22));
+    }
+
+    .about-image img {
+      border-radius: 22px;
+      aspect-ratio: 4 / 4.6;
+      object-fit: cover;
+    }
+
+    .about-content p {
+      margin-bottom: 20px;
+    }
+
+    .info-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+      margin: 28px 0;
+    }
+
+    .info-card {
+      padding: 18px;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      background: var(--surface);
+    }
+
+    .info-card span {
+      display: block;
+      color: var(--muted);
+      font-size: 12px;
+      margin-bottom: 4px;
+    }
+
+    .info-card strong {
+      font-size: 15px;
+    }
+
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 28px;
+    }
+
+    .skill-card {
+      padding: 28px;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      background: var(--surface);
+      box-shadow: 0 12px 30px rgba(30, 28, 65, 0.05);
+    }
+
+    .skill-card h3 {
+      margin-bottom: 18px;
+      font-size: 20px;
+    }
+
+    .skill {
+      margin-bottom: 20px;
+    }
+
+    .skill:last-child {
+      margin-bottom: 0;
+    }
+
+    .skill-top {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 9px;
+      font-size: 13px;
+      font-weight: 800;
+    }
+
+    .skill-bar {
+      height: 9px;
+      border-radius: 50px;
+      overflow: hidden;
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+    }
+
+    .skill-bar span {
+      display: block;
+      height: 100%;
+      border-radius: inherit;
+      background: linear-gradient(90deg, var(--primary), var(--secondary));
+    }
+
+    .timeline {
+      position: relative;
+      max-width: 850px;
+      margin: 0 auto;
+    }
+
+    .timeline::before {
+      content: "";
+      position: absolute;
+      left: 18px;
+      top: 0;
+      bottom: 0;
+      width: 2px;
+      background: var(--border);
+    }
+
+    .timeline-item {
+      position: relative;
+      padding-left: 64px;
+      margin-bottom: 34px;
+    }
+
+    .timeline-dot {
+      position: absolute;
+      left: 8px;
+      top: 8px;
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      background: var(--primary);
+      border: 6px solid var(--surface-alt);
+      box-shadow: 0 0 0 1px var(--border);
+    }
+
+    .timeline-card {
+      padding: 24px;
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      background: var(--surface);
+    }
+
+    .timeline-card small {
+      display: inline-block;
+      color: var(--primary);
+      font-weight: 800;
+      margin-bottom: 8px;
+    }
+
+    .timeline-card h3 {
+      margin-bottom: 4px;
+    }
+
+    .timeline-card h4 {
+      color: var(--muted);
+      font-size: 14px;
+      margin-bottom: 12px;
+    }
+
+    .timeline-card p {
+      color: var(--muted);
+    }
+
+    .project-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .project-card {
+      overflow: hidden;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      background: var(--surface);
+      box-shadow: 0 14px 35px rgba(30, 28, 65, 0.06);
+      transition: 0.25s ease;
+    }
+
+    .project-card:hover {
+      transform: translateY(-8px);
+      box-shadow: var(--shadow);
+    }
+
+    .project-image {
+      aspect-ratio: 16 / 10;
+      overflow: hidden;
+      background: var(--surface-alt);
+    }
+
+    .project-image img {
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.4s ease;
+    }
+
+    .project-card:hover img {
+      transform: scale(1.05);
+    }
+
+    .project-content {
+      padding: 22px;
+    }
+
+    .project-content small {
+      color: var(--primary);
+      font-weight: 800;
+    }
+
+    .project-content h3 {
+      margin: 8px 0;
+    }
+
+    .project-content p {
+      color: var(--muted);
+      font-size: 14px;
+      margin-bottom: 18px;
+    }
+
+    .project-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 18px;
+    }
+
+    .project-tags span {
+      padding: 6px 10px;
+      border-radius: 999px;
+      color: var(--primary);
+      background: rgba(109, 93, 252, 0.1);
+      font-size: 11px;
+      font-weight: 800;
+    }
+
+    .project-link {
+      color: var(--primary);
+      font-weight: 800;
+      font-size: 14px;
+    }
+
+    .certificate-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .certificate-card {
+      padding: 26px;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      background: var(--surface);
+    }
+
+    .certificate-icon {
+      width: 52px;
+      height: 52px;
+      display: grid;
+      place-items: center;
+      border-radius: 16px;
+      margin-bottom: 18px;
+      color: white;
+      background: linear-gradient(135deg, var(--primary), var(--secondary));
+      font-size: 22px;
+      font-weight: 800;
+    }
+
+    .certificate-card h3 {
+      margin-bottom: 7px;
+    }
+
+    .certificate-card p,
+    .certificate-card small {
+      color: var(--muted);
+    }
+
+    .contact-card {
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+      gap: 60px;
+      padding: 54px;
+      border-radius: 32px;
+      background:
+        linear-gradient(135deg, rgba(109, 93, 252, 0.13), rgba(155, 140, 255, 0.16)),
+        var(--surface);
+      border: 1px solid var(--border);
+    }
+
+    .contact-details {
+      display: grid;
+      gap: 14px;
+      margin-top: 26px;
+    }
+
+    .contact-detail {
+      padding: 14px 16px;
+      border-radius: 14px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+    }
+
+    .contact-detail span {
+      display: block;
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    .contact-form {
+      display: grid;
+      gap: 16px;
+    }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+      width: 100%;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 15px 16px;
+      color: var(--text);
+      background: var(--surface);
+      outline: none;
+    }
+
+    .contact-form input:focus,
+    .contact-form textarea:focus {
+      border-color: var(--primary);
+      box-shadow: 0 0 0 4px rgba(109, 93, 252, 0.1);
+    }
+
+    .contact-form textarea {
+      min-height: 150px;
+      resize: vertical;
+    }
+
+    .form-message {
+      min-height: 22px;
+      color: var(--success);
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    .site-footer {
+      padding: 34px 0;
+      border-top: 1px solid var(--border);
+      background: var(--surface);
+    }
+
+    .footer-content {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .footer-content p {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .footer-socials {
+      display: flex;
+      gap: 14px;
+    }
+
+    .footer-socials a {
+      width: 40px;
+      height: 40px;
+      display: grid;
+      place-items: center;
+      border-radius: 50%;
+      border: 1px solid var(--border);
+      font-weight: 800;
+    }
+
+    .back-top {
+      position: fixed;
+      right: 22px;
+      bottom: 22px;
+      width: 46px;
+      height: 46px;
+      border: 0;
+      border-radius: 50%;
+      color: white;
+      background: var(--primary);
+      box-shadow: 0 12px 25px rgba(109, 93, 252, 0.3);
+      cursor: pointer;
+      opacity: 0;
+      pointer-events: none;
+      transform: translateY(12px);
+      transition: 0.3s ease;
+    }
+
+    .back-top.show {
+      opacity: 1;
+      pointer-events: auto;
+      transform: translateY(0);
+    }
+
+    @media (max-width: 980px) {
+      .hero-grid,
+      .about-grid,
+      .contact-card {
+        grid-template-columns: 1fr;
+      }
+
+      .hero-content {
+        text-align: center;
+      }
+
+      .hero-content > p,
+      .hero-content h1 {
+        margin-inline: auto;
+      }
+
+      .hero-actions,
+      .hero-stats {
+        justify-content: center;
+      }
+
+      .hero-card {
+        max-width: 560px;
+        margin: 0 auto;
+      }
+
+      .project-grid,
+      .certificate-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .nav-links {
+        position: fixed;
+        inset: 76px 20px auto;
+        display: none;
+        flex-direction: column;
+        align-items: stretch;
+        padding: 24px;
+        border-radius: 20px;
+        background: var(--surface);
+        border: 1px solid var(--border);
+        box-shadow: var(--shadow);
+      }
+
+      .nav-links.open {
+        display: flex;
+      }
+
+      .menu-toggle {
+        display: block;
+      }
+
+      .nav-cta {
+        display: none;
+      }
+    }
+
+    @media (max-width: 680px) {
+      .container {
+        width: min(100% - 26px, 1120px);
+      }
+
+      .section {
+        padding: 74px 0;
+      }
+
+      .hero {
+        padding-top: 110px;
+      }
+
+      .skills-grid,
+      .project-grid,
+      .certificate-grid,
+      .info-grid,
+      .form-row {
+        grid-template-columns: 1fr;
+      }
+
+      .floating-skill,
+      .floating-project {
+        position: static;
+        margin-top: 14px;
+      }
+
+      .contact-card {
+        padding: 28px 20px;
+      }
+
+      .footer-content {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .hero-stats {
+        gap: 18px;
+      }
+    }
+  </style>
 </head>
-
 <body>
-
-  <header class="header" id="header">
-    <nav class="navbar container">
-
-      <a href="#home" class="logo">
-        <span>R</span>isani
-      </a>
-
-      <ul class="nav-links" id="navLinks">
-
-        <li>
-          <a href="#home" class="nav-link active">
-            Home
-          </a>
-        </li>
-
-        <li>
-          <a href="#about" class="nav-link">
-            About
-          </a>
-        </li>
-
-        <li>
-          <a href="#education" class="nav-link">
-            Education
-          </a>
-        </li>
-
-        <li>
-          <a href="#skills" class="nav-link">
-            Skills
-          </a>
-        </li>
-
-        <li>
-          <a href="#experience" class="nav-link">
-            Experience
-          </a>
-        </li>
-
-        <li>
-          <a href="#projects" class="nav-link">
-            Projects
-          </a>
-        </li>
-
-        <li>
-          <a href="#contact" class="nav-link">
-            Contact
-          </a>
-        </li>
-
-      </ul>
-
-      <button
-        class="menu-toggle"
-        id="menuToggle"
-        type="button"
-        aria-label="Open navigation"
-      >
-        <i class="fa-solid fa-bars"></i>
-      </button>
-
-    </nav>
-  </header>
-
-
-  <main>
-
-    <section class="hero section" id="home">
-
-      <div class="hero-shape hero-shape-one"></div>
-      <div class="hero-shape hero-shape-two"></div>
-
-      <div class="hero-container container">
-
-        <div class="hero-content reveal">
-
-          <span class="hero-tag">
-            Computer Science Undergraduate
-          </span>
-
-          <h1>
-            Hi, I'm
-            <span>Fathima Risani</span>
-          </h1>
-
-          <h2>
-            Full-Stack Developer &amp; AI Enthusiast
-          </h2>
-
-          <p>
-            I build responsive web applications, intelligent systems,
-            and practical software solutions using modern technologies.
-            I am passionate about full-stack development, artificial
-            intelligence, and creating user-friendly digital products.
-          </p>
-
-          <div class="hero-buttons">
-
-            <a href="#projects" class="btn btn-primary">
-              View My Projects
-              <i class="fa-solid fa-arrow-right"></i>
-            </a>
-
-            <a
-              href="assets/files/risanicv.webp"
-              class="btn btn-outline"
-              download
-            >
-              <i class="fa-solid fa-download"></i>
-              Download CV
-            </a>
-
-          </div>
-
-          <div class="hero-socials">
-
-            <a
-              href="https://github.com/Risha123"
-              target="_blank"
-              rel="noreferrer"
-              aria-label="GitHub"
-            >
-              <i class="fa-brands fa-github"></i>
-            </a>
-
-            <a
-              href="https://www.linkedin.com/"
-              target="_blank"
-              rel="noreferrer"
-              aria-label="LinkedIn"
-            >
-              <i class="fa-brands fa-linkedin-in"></i>
-            </a>
-
-            <a
-              href="mailto:fathimarisani@gmail.com"
-              aria-label="Email"
-            >
-              <i class="fa-solid fa-envelope"></i>
-            </a>
-
-          </div>
-
-        </div>
-
-
-        <div class="hero-image-wrap reveal">
-
-          <div class="hero-image-border">
-
-            <img
-              src="assets/images/profile.jpg"
-              alt="Fathima Risani"
-              class="hero-image"
-            >
-
-          </div>
-
-          <div class="floating-card floating-card-one">
-
-            <i class="fa-solid fa-code"></i>
-
-            <div>
-              <strong>Full-Stack</strong>
-              <span>Development</span>
-            </div>
-
-          </div>
-
-          <div class="floating-card floating-card-two">
-
-            <i class="fa-solid fa-brain"></i>
-
-            <div>
-              <strong>AI &amp; ML</strong>
-              <span>Solutions</span>
-            </div>
-
-          </div>
-
-        </div>
-
-      </div>
-
-      <a href="#about" class="scroll-down">
-        <span>Scroll Down</span>
-        <i class="fa-solid fa-arrow-down"></i>
-      </a>
-
-    </section>
-
-
-    <!-- ================= ABOUT ================= -->
-
-    <section class="about section" id="about">
-
-      <div class="container">
-
-        <div class="section-heading reveal">
-
-          <span>About Me</span>
-
-          <h2>
-            Turning ideas into useful
-            <strong>digital solutions</strong>
-          </h2>
-
-        </div>
-
-        <div class="about-grid">
-
-          <div class="about-content reveal">
-
-            <p>
-              I am a final-year BSc (Hons) Computer Science
-              undergraduate at the University of Jaffna. I have
-              experience in full-stack web development, artificial
-              intelligence, machine learning, natural language
-              processing, and database systems.
-            </p>
-
-            <p>
-              I enjoy developing solutions that solve real-world
-              problems. My projects include an AI-powered WhatsApp
-              agronomist and bookkeeping assistant, a real-time cricket
-              dashboard, restaurant management systems, disease
-              prediction applications, and smart agriculture systems.
-            </p>
-
-            <div class="about-info">
-
-              <div class="info-item">
-                <span>Name</span>
-                <strong>Fathima Risani</strong>
-              </div>
-
-              <div class="info-item">
-                <span>Degree</span>
-                <strong>BSc (Hons) Computer Science</strong>
-              </div>
-
-              <div class="info-item">
-                <span>Location</span>
-                <strong>Sri Lanka</strong>
-              </div>
-
-              <div class="info-item">
-                <span>Email</span>
-                <strong>123@gmail.com</strong>
-              </div>
-
-            </div>
-
-          </div>
-
-
-          <div class="about-highlights reveal">
-
-            <article class="highlight-card">
-
-              <div class="highlight-icon">
-                <i class="fa-solid fa-laptop-code"></i>
-              </div>
-
-              <div>
-                <h3>Full-Stack Development</h3>
-
-                <p>
-                  Building responsive applications using React,
-                  JavaScript, PHP, Laravel, Node.js, Django, and SQL.
-                </p>
-              </div>
-
-            </article>
-
-            <article class="highlight-card">
-
-              <div class="highlight-icon">
-                <i class="fa-solid fa-robot"></i>
-              </div>
-
-              <div>
-                <h3>Artificial Intelligence</h3>
-
-                <p>
-                  Developing AI, NLP, speech recognition, RAG, and
-                  machine-learning solutions.
-                </p>
-              </div>
-
-            </article>
-
-            <article class="highlight-card">
-
-              <div class="highlight-icon">
-                <i class="fa-solid fa-database"></i>
-              </div>
-
-              <div>
-                <h3>Backend &amp; Databases</h3>
-
-                <p>
-                  Creating REST APIs and managing MySQL, PostgreSQL,
-                  SQLite, and Firebase databases.
-                </p>
-              </div>
-
-            </article>
-
-          </div>
-
-        </div>
-
-      </div>
-
-    </section>
-
-
-    <section class="education section section-soft" id="education">
-
-      <div class="container">
-
-        <div class="section-heading center reveal">
-
-          <span>Education</span>
-
-          <h2>
-            My academic
-            <strong>journey</strong>
-          </h2>
-
-          <p>
-            Academic experience that built my foundation in computer
-            science and software engineering.
-          </p>
-
-        </div>
-
-        <div class="timeline">
-
-          <article class="timeline-item reveal">
-
-            <div class="timeline-marker"></div>
-
-            <div class="timeline-card">
-
-              <span class="timeline-date">
-                2022 – 2026
-              </span>
-
-              <h3>
-                BSc (Hons) in Computer Science
-              </h3>
-
-              <h4>
-                University of Jaffna
-              </h4>
-
-              <p>
-                Studying software engineering, artificial intelligence,
-                machine learning, database systems, web technologies,
-                data structures, algorithms, and computer networks.
-              </p>
-
-            </div>
-
-          </article>
-
-          <article class="timeline-item reveal">
-
-            <div class="timeline-marker"></div>
-
-            <div class="timeline-card">
-
-              <span class="timeline-date">
-                2026
-              </span>
-
-              <h3>
-                Python Certification
-              </h3>
-
-              <h4>
-                freeCodeCamp
-              </h4>
-
-              <p>
-                Successfully completed the Python Certification Exam
-                with a score of 98%.
-              </p>
-
-            </div>
-
-          </article>
-
-        </div>
-
-      </div>
-
-    </section>
-
-
-
-    <section class="skills section" id="skills">
-
-      <div class="container">
-
-        <div class="section-heading center reveal">
-
-          <span>My Skills</span>
-
-          <h2>
-            Technologies I
-            <strong>work with</strong>
-          </h2>
-
-          <p>
-            A combination of programming, web development, AI,
-            databases, and software-development tools.
-          </p>
-
-        </div>
-
-        <div class="skills-grid">
-
-          <article class="skill-category reveal">
-
-            <div class="skill-category-title">
-              <i class="fa-solid fa-code"></i>
-              <h3>Programming</h3>
-            </div>
-
-            <div class="skill-tags">
-              <span>Python</span>
-              <span>Java</span>
-              <span>JavaScript</span>
-              <span>PHP</span>
-              <span>SQL</span>
-            </div>
-
-          </article>
-
-          <article class="skill-category reveal">
-
-            <div class="skill-category-title">
-              <i class="fa-solid fa-layer-group"></i>
-              <h3>Frontend</h3>
-            </div>
-
-            <div class="skill-tags">
-              <span>HTML5</span>
-              <span>CSS3</span>
-              <span>React.js</span>
-              <span>Responsive Design</span>
-              <span>Bootstrap</span>
-            </div>
-
-          </article>
-
-          <article class="skill-category reveal">
-
-            <div class="skill-category-title">
-              <i class="fa-solid fa-server"></i>
-              <h3>Backend</h3>
-            </div>
-
-            <div class="skill-tags">
-              <span>Node.js</span>
-              <span>Express.js</span>
-              <span>Laravel</span>
-              <span>Django REST</span>
-              <span>FastAPI</span>
-            </div>
-
-          </article>
-
-          <article class="skill-category reveal">
-
-            <div class="skill-category-title">
-              <i class="fa-solid fa-brain"></i>
-              <h3>AI &amp; Machine Learning</h3>
-            </div>
-
-            <div class="skill-tags">
-              <span>TensorFlow</span>
-              <span>Keras</span>
-              <span>Scikit-learn</span>
-              <span>NLP</span>
-              <span>RAG</span>
-              <span>Whisper</span>
-            </div>
-
-          </article>
-
-          <article class="skill-category reveal">
-
-            <div class="skill-category-title">
-              <i class="fa-solid fa-database"></i>
-              <h3>Databases</h3>
-            </div>
-
-            <div class="skill-tags">
-              <span>MySQL</span>
-              <span>PostgreSQL</span>
-              <span>SQLite</span>
-              <span>Firebase</span>
-            </div>
-
-          </article>
-
-          <article class="skill-category reveal">
-
-            <div class="skill-category-title">
-              <i class="fa-solid fa-screwdriver-wrench"></i>
-              <h3>Tools</h3>
-            </div>
-
-            <div class="skill-tags">
-              <span>Git</span>
-              <span>GitHub</span>
-              <span>VS Code</span>
-              <span>Postman</span>
-              <span>Railway</span>
-              <span>Netlify</span>
-            </div>
-
-          </article>
-
-        </div>
-
-      </div>
-
-    </section>
-
-
-    <section
-      class="experience section section-soft"
-      id="experience"
-    >
-
-      <div class="container">
-
-        <div class="section-heading center reveal">
-
-          <span>Experience</span>
-
-          <h2>
-            Work and internship
-            <strong>experience</strong>
-          </h2>
-
-        </div>
-
-        <div class="experience-grid">
-
-          <article class="experience-card reveal">
-
-            <div class="experience-header">
-
-              <div class="experience-icon">
-                <i class="fa-solid fa-building"></i>
-              </div>
-
-              <span>2026 – Present</span>
-
-            </div>
-
-            <h3>Full-Stack Engineer Intern</h3>
-
-            <h4>Oncode Tech Solution (Pvt) Ltd</h4>
-
-            <p>
-              Working on responsive websites, full-stack applications,
-              admin panels, databases, CRUD systems, and practical
-              software-development tasks.
-            </p>
-
-            <div class="experience-tags">
-              <span>PHP</span>
-              <span>MySQL</span>
-              <span>JavaScript</span>
-              <span>Full Stack</span>
-            </div>
-
-          </article>
-
-          <article class="experience-card reveal">
-
-            <div class="experience-header">
-
-              <div class="experience-icon">
-                <i class="fa-brands fa-python"></i>
-              </div>
-
-              <span>2026</span>
-
-            </div>
-
-            <h3>Python Development Intern</h3>
-
-            <h4>Codveda Technologies</h4>
-
-            <p>
-              Completed Python development tasks involving
-              problem-solving, programming fundamentals, and practical
-              application development.
-            </p>
-
-            <div class="experience-tags">
-              <span>Python</span>
-              <span>Problem Solving</span>
-              <span>Development</span>
-            </div>
-
-          </article>
-
-        </div>
-
-      </div>
-
-    </section>
-
-
-
-    <section class="projects section" id="projects">
-
-      <div class="container">
-
-        <div class="section-heading center reveal">
-
-          <span>Featured Work</span>
-
-          <h2>
-            Selected
-            <strong>projects</strong>
-          </h2>
-
-          <p>
-            Projects that demonstrate my experience in full-stack
-            development, artificial intelligence, and practical
-            problem-solving.
-          </p>
-
-        </div>
-
-        <div class="projects-grid">
-
-          <article class="project-card reveal">
-
-            <div class="project-image project-image-one">
-
-              <span class="project-number">01</span>
-
-              <div class="project-icon">
-                <i class="fa-brands fa-whatsapp"></i>
-              </div>
-
-            </div>
-
-            <div class="project-content">
-
-              <span class="project-type">
-                AI · NLP · Agriculture
-              </span>
-
-              <h3>
-                WhatsApp AI Agronomist &amp; Bookkeeping Assistant
-              </h3>
-
-              <p>
-                A multilingual WhatsApp assistant designed to support
-                farmers with voice-based bookkeeping, agricultural
-                guidance, structured records, and intelligent responses.
-              </p>
-
-              <div class="project-tech">
-                <span>Python</span>
-                <span>FastAPI</span>
-                <span>Whisper</span>
-                <span>RAG</span>
-                <span>Twilio</span>
-              </div>
-
-              <div class="project-links">
-
-                <a
-                  href="https://github.com/Risha123"
-                  target="_blank"
-                  rel="noreferrer"
-                >
-                  <i class="fa-brands fa-github"></i>
-                  Source Code
-                </a>
-
-              </div>
-
-            </div>
-
-          </article>
-
-
-          <article class="project-card reveal">
-
-            <div class="project-image project-image-two">
-
-              <span class="project-number">02</span>
-
-              <div class="project-icon">
-                <i class="fa-solid fa-chart-line"></i>
-              </div>
-
-            </div>
-
-            <div class="project-content">
-
-              <span class="project-type">
-                Full Stack · Real-Time
-              </span>
-
-              <h3>
-                AI Cricket Dashboard
-              </h3>
-
-              <p>
-                A real-time cricket dashboard with live scores, team
-                statistics, player information, match insights, and
-                win-probability visualizations.
-              </p>
-
-              <div class="project-tech">
-                <span>React</span>
-                <span>Django</span>
-                <span>REST API</span>
-                <span>WebSocket</span>
-                <span>PostgreSQL</span>
-              </div>
-
-              <div class="project-links">
-
-                <a
-                  href="https://github.com/Risha123"
-                  target="_blank"
-                  rel="noreferrer"
-                >
-                  <i class="fa-brands fa-github"></i>
-                  Source Code
-                </a>
-
-              </div>
-
-            </div>
-
-          </article>
-
-
-          <article class="project-card reveal">
-
-            <div class="project-image project-image-three">
-
-              <span class="project-number">03</span>
-
-              <div class="project-icon">
-                <i class="fa-solid fa-utensils"></i>
-              </div>
-
-            </div>
-
-            <div class="project-content">
-
-              <span class="project-type">
-                Full Stack · Restaurant
-              </span>
-
-              <h3>
-                Restaurant Management System
-              </h3>
-
-              <p>
-                A restaurant website and admin dashboard featuring menu
-                management, order processing, live kitchen operations,
-                customer reviews, offers, gallery management, and
-                analytics.
-              </p>
-
-              <div class="project-tech">
-                <span>React</span>
-                <span>Express</span>
-                <span>MySQL</span>
-                <span>JWT</span>
-              </div>
-
-              <div class="project-links">
-
-                <a
-                  href="https://github.com/Risha123"
-                  target="_blank"
-                  rel="noreferrer"
-                >
-                  <i class="fa-brands fa-github"></i>
-                  Source Code
-                </a>
-
-              </div>
-
-            </div>
-
-          </article>
-
-
-          <article class="project-card reveal">
-
-            <div class="project-image project-image-four">
-
-              <span class="project-number">04</span>
-
-              <div class="project-icon">
-                <i class="fa-solid fa-leaf"></i>
-              </div>
-
-            </div>
-
-            <div class="project-content">
-
-              <span class="project-type">
-                Machine Learning · Agriculture
-              </span>
-
-              <h3>
-                Leaf Disease Prediction
-              </h3>
-
-              <p>
-                A machine-learning application that identifies plant
-                leaf diseases from images and provides prediction
-                results to support early crop-disease detection.
-              </p>
-
-              <div class="project-tech">
-                <span>Python</span>
-                <span>TensorFlow</span>
-                <span>Keras</span>
-                <span>Computer Vision</span>
-              </div>
-
-              <div class="project-links">
-
-                <a
-                  href="https://github.com/Risha123"
-                  target="_blank"
-                  rel="noreferrer"
-                >
-                  <i class="fa-brands fa-github"></i>
-                  Source Code
-                </a>
-
-              </div>
-
-            </div>
-
-          </article>
-
-        </div>
-
-        <div class="projects-more reveal">
-
-          <a
-            href="https://github.com/Risha123"
-            target="_blank"
-            rel="noreferrer"
-            class="btn btn-outline"
-          >
-            View More on GitHub
-            <i class="fa-brands fa-github"></i>
-          </a>
-
-        </div>
-
-      </div>
-
-    </section>
-
-
-
-    <section class="contact section section-soft" id="contact">
-
-      <div class="container">
-
-        <div class="contact-grid">
-
-          <div class="contact-content reveal">
-
-            <div class="section-heading">
-
-              <span>Contact Me</span>
-
-              <h2>
-                Let's build something
-                <strong>great together</strong>
-              </h2>
-
-            </div>
-
-            <p>
-              I am interested in internship opportunities, full-stack
-              development, AI projects, and software-engineering
-              collaborations.
-            </p>
-
-            <div class="contact-list">
-
-              <a
-                href="mailto:fathimarisani@gmail.com"
-                class="contact-item"
-              >
-
-                <div class="contact-icon">
-                  <i class="fa-solid fa-envelope"></i>
-                </div>
-
-                <div>
-                  <span>Email</span>
-                  <strong>123@gmail.com</strong>
-                </div>
-
-              </a>
-
-              <div class="contact-item">
-
-                <div class="contact-icon">
-                  <i class="fa-solid fa-location-dot"></i>
-                </div>
-
-                <div>
-                  <span>Location</span>
-                  <strong>Sri Lanka</strong>
-                </div>
-
-              </div>
-
-              <a
-                href="https://github.com/Risha123"
-                target="_blank"
-                rel="noreferrer"
-                class="contact-item"
-              >
-
-                <div class="contact-icon">
-                  <i class="fa-brands fa-github"></i>
-                </div>
-
-                <div>
-                  <span>GitHub</span>
-                  <strong>123</strong>
-                </div>
-
-              </a>
-
-            </div>
-
-          </div>
-
-
-          <form
-            class="contact-form reveal"
-            id="contactForm"
-          >
-
-            <div class="form-row">
-
-              <div class="form-group">
-
-                <label for="name">
-                  Full Name
-                </label>
-
-                <input
-                  type="text"
-                  id="name"
-                  name="name"
-                  placeholder="Enter your name"
-                  required
-                >
-
-              </div>
-
-              <div class="form-group">
-
-                <label for="email">
-                  Email Address
-                </label>
-
-                <input
-                  type="email"
-                  id="email"
-                  name="email"
-                  placeholder="Enter your email"
-                  required
-                >
-
-              </div>
-
-            </div>
-
-            <div class="form-group">
-
-              <label for="subject">
-                Subject
-              </label>
-
-              <input
-                type="text"
-                id="subject"
-                name="subject"
-                placeholder="Enter message subject"
-                required
-              >
-
-            </div>
-
-            <div class="form-group">
-
-              <label for="message">
-                Message
-              </label>
-
-              <textarea
-                id="message"
-                name="message"
-                rows="6"
-                placeholder="Write your message..."
-                required
-              ></textarea>
-
-            </div>
-
-            <button
-              type="submit"
-              class="btn btn-primary form-submit"
-            >
-              Send Message
-              <i class="fa-solid fa-paper-plane"></i>
-            </button>
-
-            <p
-              class="form-message"
-              id="formMessage"
-            ></p>
-
-          </form>
-
-        </div>
-
-      </div>
-
-    </section>
-
-  </main>
-
-
-
-  <footer class="footer">
-
-    <div class="container footer-content">
-
-      <div>
-
-        <a href="#home" class="logo footer-logo">
-          <span>R</span>isani
-        </a>
-
-        <p>
-          Full-Stack Developer &amp; AI Enthusiast
-        </p>
-
-      </div>
-
-      <div class="footer-socials">
-
-        <a
-          href="https://github.com/Risha123"
-          target="_blank"
-          rel="noreferrer"
-          aria-label="GitHub"
-        >
-          <i class="fa-brands fa-github"></i>
-        </a>
-
-        <a
-          href="https://www.linkedin.com/"
-          target="_blank"
-          rel="noreferrer"
-          aria-label="LinkedIn"
-        >
-          <i class="fa-brands fa-linkedin-in"></i>
-        </a>
-
-        <a
-          href="mailto:fathimarisani@gmail.com"
-          aria-label="Email"
-        >
-          <i class="fa-solid fa-envelope"></i>
-        </a>
-
-      </div>
-
-    </div>
-
-    <div class="footer-bottom">
-
-      <div class="container">
-
-        <p>
-          © <span id="currentYear"></span>
-          Fathima Risani. All rights reserved.
-        </p>
-
-        <a href="#home">
-          Back to Top
-          <i class="fa-solid fa-arrow-up"></i>
-        </a>
-
-      </div>
-
-    </div>
-
-  </footer>
-
-
-  <script src="script.js"></script>
-
+<header class="site-header" id="siteHeader">
+<nav class="navbar container">
+<a class="brand" href="#home">
+<span class="brand-mark">R</span>
+<span>Risani Portfolio</span>
+</a>
+<ul class="nav-links" id="navLinks">
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#experience">Experience</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#certificates">Certificates</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+<div class="nav-actions">
+<button aria-label="Toggle dark mode" class="theme-toggle" id="themeToggle">☾</button>
+<a class="primary-button nav-cta" href="#contact">Hire Me</a>
+<button aria-label="Open menu" class="menu-toggle" id="menuToggle">
+<span></span>
+<span></span>
+<span></span>
+</button>
+</div>
+</nav>
+</header>
+<main>
+<section class="hero" id="home">
+<div class="container hero-grid">
+<div class="hero-content">
+<span class="eyebrow">Software Engineer | Full-Stack Developer</span>
+<h1>Hello, I'm <span>Risani.</span></h1>
+<p>I’m a Computer Science graduate from the University of Jaffna, building practical full-stack applications and AI-powered solutions. My interests span software engineering, backend and frontend development, QA, NLP and retrieval-augmented generation.</p>
+<div class="hero-actions">
+<a class="primary-button" href="#projects">View My Work →</a>
+<a class="secondary-button" download="" href="assets/files/risanicv.pdf">Download CV</a>
+</div>
+<div class="hero-stats">
+<div class="hero-stat">
+<strong>04+</strong>
+<span>Featured Projects</span>
+</div>
+<div class="hero-stat">
+<strong>Full-Stack</strong>
+<span>Development Focus</span>
+</div>
+<div class="hero-stat">
+<strong>3</strong>
+<span>Languages</span>
+</div>
+</div>
+</div>
+<div class="hero-card">
+<div class="hero-photo-wrap">
+<img alt="Ibrahim Fathima Risani" src="assets/images/profile.jpeg"/>
+<div class="availability">Open to opportunities</div>
+</div>
+<div class="floating-skill">Full-Stack &amp; AI</div>
+<div class="floating-project">
+<strong>04+</strong>
+<span>Featured Projects</span>
+</div>
+</div>
+</div>
+</section>
+<section class="section" id="about">
+<div class="container about-grid">
+<div class="about-image">
+<img alt="Ibrahim Fathima Risani" src="assets/images/profile.jpeg"/>
+</div>
+<div class="about-content">
+<span class="eyebrow">About Me</span>
+<h2>Building software that solves real problems.</h2>
+<p>Ibrahim Fathima Risani is a Computer Science graduate from the University of Jaffna with practical experience in full-stack development, quality assurance and applied AI research.</p>
+<p>I work with React, Laravel, PHP, Python, REST APIs and databases, and explore NLP, multilingual conversational AI, RAG pipelines and systematic software evaluation.</p>
+<div class="info-grid">
+<div class="info-card">
+<span>Name</span>
+<strong>Ibrahim Fathima Risani</strong>
+</div>
+<div class="info-card">
+<span>Email</span>
+<strong>fathimarisani21@gmail.com</strong>
+</div>
+<div class="info-card">
+<span>Location</span>
+<strong>KPS cross lane, Oddamavadi - 01, Batticaloa , Sri Lanka</strong>
+</div>
+<div class="info-card">
+<span>Career Goal</span>
+<strong>Software Engineering &amp; AI</strong>
+</div>
+</div>
+<a class="primary-button" href="#contact">Let's Work Together</a>
+<div class="research-highlight" style="margin:22px 0;padding:18px;border:1px solid var(--border);border-radius:16px;background:var(--surface-alt);"><strong>Research interests</strong><p style="margin:8px 0 0;font-size:14px;">Conversational AI, NLP, multilingual speech recognition, RAG, information retrieval, AI for agriculture and model evaluation.</p></div></div>
+</div>
+</section>
+<section class="section section-alt" id="skills">
+<div class="container">
+<div class="section-heading center">
+<span class="eyebrow">My Skills</span>
+<h2>Technologies I use</h2>
+<p>Technologies and tools used across development, research and testing.</p>
+</div>
+<div class="skills-grid"><article class="skill-card"><h3>Programming Languages</h3><p class="skill-description" style="color:var(--muted);font-size:13px;margin:0 0 16px;">Used for application logic, backend development, scripting, data processing and database queries.</p><div class="project-tags"><span>Python</span><span>Java</span><span>JavaScript</span><span>PHP</span><span>SQL</span></div></article><article class="skill-card"><h3>Frontend Development</h3><p class="skill-description" style="color:var(--muted);font-size:13px;margin:0 0 16px;">Build responsive interfaces, reusable components, dashboards, forms and user-facing application workflows.</p><div class="project-tags"><span>React.js</span><span>Next.js</span><span>TypeScript</span><span>HTML</span><span>CSS</span><span>Tailwind CSS</span><span>Inertia.js</span></div></article><article class="skill-card"><h3>Backend &amp; APIs</h3><p class="skill-description" style="color:var(--muted);font-size:13px;margin:0 0 16px;">Develop server-side features, REST endpoints, authentication flows, validation, integrations and real-time communication.</p><div class="project-tags"><span>Laravel</span><span>Django</span><span>Django REST Framework</span><span>Flask</span><span>FastAPI</span><span>Node.js</span><span>REST APIs</span><span>WebSockets</span><span>JWT Authentication</span><span>Email OTP</span><span>Laravel Migrations</span></div></article><article class="skill-card"><h3>Databases &amp; Tools</h3><p class="skill-description" style="color:var(--muted);font-size:13px;margin:0 0 16px;">Work with relational and cloud databases, version control, API debugging, deployment-related configuration and caching.</p><div class="project-tags"><span>MySQL</span><span>PostgreSQL</span><span>Firebase</span><span>Redis</span><span>Git</span><span>GitHub</span><span>Postman</span><span>Cloudflare</span><span>XAMPP</span><span>Composer</span><span>Vite</span></div></article><article class="skill-card"><h3>AI, ML &amp; NLP</h3><p class="skill-description" style="color:var(--muted);font-size:13px;margin:0 0 16px;">Explore machine learning workflows, multilingual text processing, speech recognition, semantic retrieval and RAG-based response generation.</p><div class="project-tags"><span>Machine Learning</span><span>Deep Learning</span><span>NLP</span><span>RAG</span><span>LangChain</span><span>TensorFlow</span><span>Scikit-learn</span><span>Whisper</span><span>Hybrid Retrieval</span><span>Cross-Encoder Reranking</span><span>Prompt Evaluation</span></div></article><article class="skill-card"><h3>Testing &amp; Integration</h3><p class="skill-description" style="color:var(--muted);font-size:13px;margin:0 0 16px;">Test application workflows, reproduce and document defects, validate APIs and integrate external services through webhooks.</p><div class="project-tags"><span>Manual QA</span><span>Playwright</span><span>TestRail</span><span>API Testing</span><span>Twilio</span><span>Webhook Integration</span><span>Regression Testing</span><span>Workflow Testing</span><span>Defect Reporting</span></div></article></div>
+</div>
+</section>
+<section class="section" id="experience">
+<div class="container">
+<div class="section-heading center">
+<span class="eyebrow">Experience &amp; Education</span>
+<h2>Experience and education</h2>
+</div>
+<div class="timeline"><article class="timeline-item"><span class="timeline-dot"></span><div class="timeline-card"><small>2026 – Present</small><h3>QA Tester</h3><h4>Infiny Coder</h4><p>Manually test POS workflows, identify functional and UI issues, reproduce defects and document findings.</p></div></article><article class="timeline-item"><span class="timeline-dot"></span><div class="timeline-card"><small>July 2026 – January 2027</small><h3>Software Development Intern</h3><h4>OnCode Tech Solution (Pvt) Ltd</h4><p>Contributed to Laravel/PHP and React application work, API and database tasks, authentication workflows, debugging and LMS-related modules.</p></div></article>
+</div>
+</section>
+<section class="section section-alt" id="projects">
+<div class="container">
+<div class="section-heading center">
+<span class="eyebrow">Selected Projects</span>
+<h2>Projects I have created</h2>
+<p>Selected academic, research, development and QA work. Each project highlights its purpose, technical stack and the areas of implementation or evaluation involved.</p>
+</div>
+<div class="project-grid"><article class="project-card"><div class="project-image"><img alt="Trilingual Agricultural Advisory &amp; Bookkeeping Assistant" src="https://images.unsplash.com/photo-1555949963-ff9fe0c870eb?auto=format&amp;fit=crop&amp;w=900&amp;q=85"/></div><div class="project-content"><small>Research focus</small><h3>Trilingual Agricultural Advisory &amp; Bookkeeping Assistant</h3><p>Designed around a central query-understanding and routing layer for farmer questions. The system combines text and voice input, language normalization, retrieval-grounded agricultural knowledge and bookkeeping-related query handling.</p><p class="project-contribution" style="color:var(--muted);font-size:13px;margin:0 0 16px;">Research and implementation focus: multilingual query handling, Whisper-based speech recognition experiments, hybrid RRF retrieval, reranking experiments, evaluation across test queries and WhatsApp integration planning.</p><div class="project-tags"><span>Python</span><span>FastAPI</span><span>NLP</span><span>RAG</span><span>Whisper</span><span>Twilio</span></div><a class="project-link" href="#contact">Discuss this project →</a></div></article><article class="project-card"><div class="project-image"><img alt="SmartPath Learning Management System" src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&amp;fit=crop&amp;w=900&amp;q=85"/></div><div class="project-content"><small>Full-stack development</small><h3>SmartPath Learning Management System</h3><p>A batch-aware learning management system with separate student, lecturer and administrator workflows. Core areas include course and batch management, student applications, payments, timetables, learning content and certificate settings.</p><p class="project-contribution" style="color:var(--muted);font-size:13px;margin:0 0 16px;">Development focus: Laravel backend, React and Inertia interfaces, MySQL schema and migrations, API integration, form validation, role-based workflows and debugging.</p><div class="project-tags"><span>Laravel</span><span>React</span><span>Inertia.js</span><span>MySQL</span><span>Tailwind</span></div><a class="project-link" href="#contact">Discuss this project →</a></div></article><article class="project-card"><div class="project-image"><img alt="Business Portfolio Platform" src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&amp;fit=crop&amp;w=900&amp;q=85"/></div><div class="project-content"><small>SaaS-style web platform</small><h3>Business Portfolio Platform</h3><p>A configurable platform for creating and managing professional portfolio websites, including reusable templates, site modules, content sections and administrative controls.</p><p class="project-contribution" style="color:var(--muted);font-size:13px;margin:0 0 16px;">Development focus: Laravel/PHP application structure, React interfaces, database-backed modules, authentication, CRUD workflows, configuration and Git-based collaboration.</p><div class="project-tags"><span>Laravel</span><span>PHP</span><span>React</span><span>MySQL</span><span>REST APIs</span></div><a class="project-link" href="#contact">Discuss this project →</a></div></article><article class="project-card"><div class="project-image"><img alt="Wowzoo C2C Marketplace" src="https://images.unsplash.com/photo-1559028012-481c04fa702d?auto=format&amp;fit=crop&amp;w=900&amp;q=85"/></div><div class="project-content"><small>Marketplace development</small><h3>C2C Marketplace</h3><p>A consumer-to-consumer marketplace project involving frontend work and migration-related investigation, including review of Firebase usage and alternative file/image handling approaches.</p><p class="project-contribution" style="color:var(--muted);font-size:13px;margin:0 0 16px;">Technical focus: Next.js and TypeScript frontend work, Firebase investigation, Laravel migration tasks and Cloudflare-based storage exploration.</p><div class="project-tags"><span>Next.js</span><span>TypeScript</span><span>Firebase</span><span>Laravel</span><span>Cloudflare</span></div><a class="project-link" href="#contact">Discuss this project →</a></div></article><article class="project-card"><div class="project-image"><img alt="E-commerce quality assurance testing" src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&amp;fit=crop&amp;w=900&amp;q=85"/></div><div class="project-content"><small>Quality Assurance</small><h3>POS System – Manual QA</h3><p>Manual quality assurance work covering key e-commerce and POS-style user journeys, interface behaviour, product workflows and account-related scenarios.</p><p class="project-contribution" style="color:var(--muted);font-size:13px;margin:0 0 16px;">Testing focus: execute user workflows, identify and reproduce functional/UI defects, record clear findings, and verify expected behaviour across the application.</p><div class="project-tags"><span>Manual Testing</span><span>TestRail</span><span>Playwright</span><span>Regression Testing</span><span>Defect Reporting</span></div><a class="project-link" href="#contact">Discuss this work →</a></div></article></div>
+</div>
+</section>
+<section class="section" id="certificates">
+<div class="container">
+<div class="section-heading center">
+<span class="eyebrow">Certificates</span>
+<h2>Learning and achievements</h2>
+</div>
+<div class="certificate-grid"><article class="certificate-card"><div class="certificate-icon">01</div><h3>Python Certification</h3><p>freeCodeCamp</p><small>Passed – July 2026</small><p style="margin-top:12px;font-size:13px;">Python programming certification.</p></article><article class="certificate-card"><div class="certificate-icon">02</div><h3>Artificial Intelligence</h3><p>DecodeLabs</p><small>Certificate</small><p style="margin-top:12px;font-size:13px;">AI-focused learning and professional development.</p></article></div>
+</div>
+</section>
+<section class="section section-alt" id="contact">
+<div class="container contact-card">
+<div class="contact-content">
+<span class="eyebrow">Contact Me</span>
+<h2>Have a project or opportunity in mind?</h2>
+<p>I’m interested in software engineering, full-stack development, AI projects, QA opportunities and technical collaborations.</p>
+<div class="contact-details">
+<div class="contact-detail">
+<span>Email</span>
+<strong>fathimarisani21@gmail.com</strong>
+</div>
+<div class="contact-detail">
+<span>Phone</span>
+<strong>0770101503</strong>
+</div>
+<div class="contact-detail">
+<span>Location</span>
+<strong>KPS cross lane, Oddamavadi - 01, Batticaloa , Sri Lanka</strong>
+</div>
+</div>
+</div>
+<form class="contact-form" id="contactForm">
+<div class="form-row">
+<input id="name" placeholder="Your name" required="" type="text"/>
+<input id="email" placeholder="Email address" required="" type="email"/>
+</div>
+<input id="subject" placeholder="Subject" required="" type="text"/>
+<textarea id="message" placeholder="Write your message" required=""></textarea>
+<button class="primary-button" type="submit">Send Message</button>
+<p class="form-message" id="formMessage"></p>
+</form>
+</div>
+</section>
+</main>
+<footer class="site-footer">
+<div class="container footer-content">
+<p>© <span id="currentYear"></span> Ibrahim Fathima Risani. All rights reserved.</p>
+<div class="footer-socials">
+<a aria-label="GitHub" href="https://github.com/Risha123-design">G</a>
+<a aria-label="LinkedIn" href="https://www.linkedin.com/in/fathima-risani26/">in</a>
+<a aria-label="Email" href="mailto:fathimarisani21@gmail.com">@</a>
+</div>
+</div>
+</footer>
+<button aria-label="Back to top" class="back-top" id="backTop">↑</button>
+<script>
+    const siteHeader = document.getElementById("siteHeader");
+    const themeToggle = document.getElementById("themeToggle");
+    const menuToggle = document.getElementById("menuToggle");
+    const navLinks = document.getElementById("navLinks");
+    const backTop = document.getElementById("backTop");
+    const currentYear = document.getElementById("currentYear");
+    const contactForm = document.getElementById("contactForm");
+    const formMessage = document.getElementById("formMessage");
+
+    currentYear.textContent = new Date().getFullYear();
+
+    function updateScrollElements() {
+      siteHeader.classList.toggle("scrolled", window.scrollY > 20);
+      backTop.classList.toggle("show", window.scrollY > 500);
+    }
+
+    updateScrollElements();
+    window.addEventListener("scroll", updateScrollElements);
+
+    themeToggle.addEventListener("click", () => {
+      document.body.classList.toggle("dark");
+
+      const darkModeEnabled = document.body.classList.contains("dark");
+      themeToggle.textContent = darkModeEnabled ? "☀" : "☾";
+
+      localStorage.setItem(
+        "risaniPortfolioTheme",
+        darkModeEnabled ? "dark" : "light"
+      );
+    });
+
+    const savedTheme = localStorage.getItem("risaniPortfolioTheme");
+
+    if (savedTheme === "dark") {
+      document.body.classList.add("dark");
+      themeToggle.textContent = "☀";
+    }
+
+    menuToggle.addEventListener("click", () => {
+      navLinks.classList.toggle("open");
+    });
+
+    document.querySelectorAll(".nav-links a").forEach((link) => {
+      link.addEventListener("click", () => {
+        navLinks.classList.remove("open");
+      });
+    });
+
+    backTop.addEventListener("click", () => {
+      window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+      });
+    });
+
+    contactForm.addEventListener("submit", (event) => {
+      event.preventDefault();
+
+      const name = document.getElementById("name").value.trim();
+      const email = document.getElementById("email").value.trim();
+      const subject = document.getElementById("subject").value.trim();
+      const message = document.getElementById("message").value.trim();
+
+      if (!name || !email || !subject || !message) {
+        formMessage.textContent = "Please complete all fields.";
+        formMessage.style.color = "#d14343";
+        return;
+      }
+
+      const recipient = "fathimarisani21@gmail.com";
+      const mailSubject = encodeURIComponent(subject);
+      const mailBody = encodeURIComponent(`Name: ${name}\nEmail: ${email}\n\n${message}`);
+      window.location.href = `mailto:${recipient}?subject=${mailSubject}&body=${mailBody}`;
+      formMessage.textContent = "Your email application should open with the message prepared.";
+      formMessage.style.color = "var(--success)";
+    });
+
+    const sections = document.querySelectorAll("main section[id]");
+    const navigationLinks = document.querySelectorAll(".nav-links a");
+
+    const sectionObserver = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (!entry.isIntersecting) return;
+
+          navigationLinks.forEach((link) => {
+            link.classList.toggle(
+              "active",
+              link.getAttribute("href") === `#${entry.target.id}`
+            );
+          });
+        });
+      },
+      {
+        threshold: 0.45
+      }
+    );
+
+    sections.forEach((section) => sectionObserver.observe(section));
+  </script>
 </body>
 </html>
