@@ -5,6 +5,8 @@
 
 <!DOCTYPE html>
 
+<!DOCTYPE html>
+
 <html lang="en">
 <head>
 <meta charset="utf-8"/>
@@ -902,7 +904,38 @@
         gap: 18px;
       }
     }
-  </style>
+  
+
+/* Portfolio image layout refinement */
+.hero-grid {
+  grid-template-columns: minmax(0, 1.2fr) minmax(260px, 0.8fr);
+  gap: 48px;
+}
+
+.hero-card {
+  width: 100%;
+  max-width: 360px;
+  padding: 16px;
+  margin-left: auto;
+}
+
+.hero-photo-wrap {
+  aspect-ratio: 4 / 4.6;
+  max-height: 390px;
+}
+
+.about-grid {
+  grid-template-columns: minmax(0, 1fr);
+  max-width: 900px;
+}
+
+@media (max-width: 980px) {
+  .hero-card {
+    max-width: 340px;
+    margin: 0 auto;
+  }
+}
+</style>
 </head>
 <body>
 <header class="site-header" id="siteHeader">
@@ -972,9 +1005,7 @@
 </section>
 <section class="section" id="about">
 <div class="container about-grid">
-<div class="about-image">
-<img alt="Ibrahim Fathima Risani" src="assets/images/profile.jpeg"/>
-</div>
+
 <div class="about-content">
 <span class="eyebrow">About Me</span>
 <h2>Building software that solves real problems.</h2>
@@ -1020,7 +1051,7 @@
 </div>
 <div class="timeline"><article class="timeline-item"><span class="timeline-dot"></span><div class="timeline-card"><small>2026 – Present</small><h3>QA Tester</h3><h4>Infiny Coder</h4><p>Manually test POS workflows, identify functional and UI issues, reproduce defects and document findings.</p></div></article><article class="timeline-item"><span class="timeline-dot"></span><div class="timeline-card"><small>July 2026 – January 2027</small><h3>Software Development Intern</h3><h4>OnCode Tech Solution (Pvt) Ltd</h4><p>Contributed to Laravel/PHP and React application work, API and database tasks, authentication workflows, debugging and LMS-related modules.</p></div></article>
 </div>
-</section>
+</div></section>
 <section class="section section-alt" id="projects">
 <div class="container">
 <div class="section-heading center">
